@@ -1,0 +1,65 @@
+/* Write your CSS here */
+.header-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 20px;
+  height: 40px;
+  border-bottom: 1px solid #616e7c;
+}
+.logo {
+  height: 40px;
+}
+.menu {
+  font-size: 20px;
+  cursor: pointer;
+}
+.popup-main-container {
+  display: flex;
+}
+.popup-inner-container {
+  display: flex;
+  flex-direction: column;
+  height: 85vh;
+
+  align-items: center;
+}
+.trigger-button {
+  align-self: flex-end;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  border: none;
+  cursor: pointer;
+}
+.close-icon {
+  font-size: 25px;
+}
+.close-container {
+  width: 70vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  background-color: #ffffff;
+}
+.popup-item-container {
+  display: flex;
+}
+.home-icon {
+  font-size: 30px;
+  margin-top: 20px;
+  margin-right: 5px;
+}
+.item-para {
+  font-size: 22px;
+  margin-top: 25px;
+}
+.link {
+  text-decoration: none;
+  color: #000000;
+}
+.list {
+  list-style-type: none;
+}
